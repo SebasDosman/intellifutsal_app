@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+.git
+.env
+.env.*
+!.env.template
+*.log
+.DS_Store
+.vite
+.cache
+.idea
+.vscode
+Dockerfile
+docker-compose.yml
